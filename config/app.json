@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Colong web",
+  "packageName": "com.web2apk.colongwebuc4v",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "wifi_state"
+  ]
 }
